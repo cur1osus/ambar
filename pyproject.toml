@@ -1,0 +1,20 @@
+[project]
+name = "ambar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiofiles>=24.1.0",
+    "aiogram>=3.22.0",
+    "aiomysql>=0.3.2",
+    "aiosqlite>=0.21.0",
+    "cryptography>=46.0.3",
+    "fastapi>=0.121.0",
+    "httpx>=0.28.1",
+    "pydantic>=2.11.10",
+    "pydantic-settings>=2.11.0",
+    "python-multipart>=0.0.20",
+    "sqlalchemy>=2.0.44",
+    "uvicorn[standard]>=0.38.0",
+]
